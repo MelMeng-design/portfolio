@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe coding — Melanie Meng</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="public">
+
+<header class="topbar">
+  <a href="index.html">Melanie Meng</a>
+  <nav>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="case-head">
+    <a class="back" href="index.html#work">← All work</a>
+    <p class="label accent" style="margin-top:28px">03 · leboncoin · Ways of working</p>
+    <h1 class="case-title reveal">Showed designers could ship to production, and shaped the product organisation's AI initiative.</h1>
+    <div class="case-meta reveal">
+      <div><span class="label">My role</span>Initiator and organiser of the proof of concept</div>
+      <div><span class="label">Team</span>3 product–engineering pairs</div>
+      <div><span class="label">Timeline</span>POC: February 2026<br>Initiative: April–June 2026</div>
+      <div><span class="label">Scope</span>Android, iOS, web, design system</div>
+    </div>
+  </section>
+
+  <figure class="hero-visual reveal">
+    <div class="before-after">
+      <figure><img src="assets/vibe-coding/before.png" alt="Search suggestions before the change"><figcaption>Before</figcaption></figure>
+      <figure><img src="assets/vibe-coding/after.png" alt="Search suggestions after the change, with a darker, more accessible orange"><figcaption>After: a darker orange, for accessibility, to improve the contrast between text and background</figcaption></figure>
+    </div>
+    <figcaption>The first change shipped to production by a designer, with no line of code written by hand.</figcaption>
+  </figure>
+
+  <div class="case-body">
+    <nav class="toc" aria-label="Sections">
+      <a href="#tldr">TL;DR</a>
+      <a href="#spark">The spark</a>
+      <a href="#poc">The POC</a>
+      <a href="#blockers">What blocked</a>
+      <a href="#questions">The right questions</a>
+      <a href="#leadership">To leadership</a>
+      <a href="#scale">Scaling up</a>
+      <a href="#now">Where it stands</a>
+      <a href="#now">Making it last</a>
+      <a href="#learnings">What I learned</a>
+    </nav>
+
+    <div>
+      <section class="chapter" id="tldr">
+        <span class="label">TL;DR</span>
+        <div class="tldr reveal"><ul>
+          <li><b>Problem</b><span>Could designers and PMs contribute to code with AI, safely?</span></li>
+          <li><b>What I did</b><span>Tested it myself, ran a POC with 3 pairs, presented the learnings to leadership.</span></li>
+          <li><b>Result</b><span>My recommendations became the basis of the product organisation's AI initiative.</span></li>
+        </ul></div>
+        <div class="facts reveal">
+          <div><strong>2</strong><span>changes shipped to production in the POC</span></div>
+          <div><strong>15</strong><span>product profiles in the initiative</span></div>
+          <div><strong>4</strong><span>platforms targeted</span></div>
+        </div>
+        <ol class="timeline reveal" aria-label="Timeline">
+          <li><div class="when">Mid-December 2025</div><div class="what">Talk on vibe coding at Qonto</div></li>
+          <li><div class="when">Right after</div><div class="what">Solo test on an engineer's machine</div></li>
+          <li class="key"><div class="when">Mid-February 2026</div><div class="what">POC with 3 pairs</div></li>
+          <li class="key"><div class="when">March 4th, 2026</div><div class="what">Presentation to leadership</div></li>
+          <li><div class="when">April 2nd</div><div class="what">Initiative kick-off</div></li>
+          <li><div class="when">April 14th–17th</div><div class="what">Dedicated week, then every Monday until June</div></li>
+        </ol>
+      </section>
+
+      <section class="chapter" id="spark">
+        <span class="label">The spark</span>
+        <h2 class="reveal">Prove it on myself first.</h2>
+        <p class="reveal">After a talk at Qonto, I made a real change on an engineer's machine, in natural language. It worked, so I organised a POC with the first two volunteers and myself: three designer–engineer pairs. The CPO asked for a weekly update.</p>
+      </section>
+
+      <section class="chapter" id="poc">
+        <span class="label">The POC · February 2026</span>
+        <h2 class="reveal">Small, pre-validated changes, to learn without risk.</h2>
+        <ul class="pairs-compact reveal">
+          <li><span>Android</span>Designer + engineer<em class="ok">Set up</em></li>
+          <li><span>Android</span>Designer + engineer<em class="ok">Set up</em></li>
+          <li><span>iOS</span>Design system designer + engineer<em class="ko">No time to set up</em></li>
+        </ul>
+        <div class="facts reveal">
+          <div><strong>2</strong><span>changes live in production</span></div>
+          <div><strong>0</strong><span>lines of code written by hand</span></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="blockers">
+        <span class="label">What blocked</span>
+        <h2 class="reveal">The code was easy. Autonomy wasn't.</h2>
+        <p class="reveal">Environment setup, jargon, no visual feedback, back-and-forth in the terminal.</p>
+      </section>
+
+      <section class="chapter" id="questions">
+        <span class="label">The right questions</span>
+        <h2 class="reveal">Before scaling, decide who owns what.</h2>
+        <p class="reveal">I framed and ran the retrospective with all participants, and pushed them to put their concerns into words. Three questions came out of it:</p>
+        <div class="qcards">
+          <div class="qcard reveal"><h3>Governance</h3><ul><li>Who decides what goes to production?</li></ul></div>
+          <div class="qcard reveal"><h3>Quality</h3><ul><li>How do we guarantee code and design quality without flooding engineers with reviews?</li></ul></div>
+          <div class="qcard reveal"><h3>Adoption</h3><ul><li>How do we make it accessible to designers?</li></ul></div>
+        </div>
+        <div class="decision mycall reveal">
+          <span class="label">My call</span>
+          <p class="serif">Turn the team's concerns into questions, and answer them before scaling.</p>
+        </div>
+      </section>
+
+      <section class="chapter" id="leadership">
+        <span class="label">To leadership · March 4th</span>
+        <h2 class="reveal">A recommendation leadership built on.</h2>
+        <p class="reveal">I presented it to the CPO, CTO, principal architect and AI transformation director:</p>
+        <ol class="steps reveal">
+          <li><div><h3>Start with small contributions: wording, UI fixes</h3></div></li>
+          <li><div><h3>Use a better-framed tool: Claude Code, with screenshot testing</h3></div></li>
+          <li><div><h3>Succeed on all four platforms: web, iOS, Android, backend</h3></div></li>
+          <li><div><h3>Define a validation process</h3></div></li>
+        </ol>
+      </section>
+
+      <section class="chapter" id="scale">
+        <span class="label">Scaling up · April 2026</span>
+        <h2 class="reveal">15 product profiles, each paired with an engineer.</h2>
+        <p class="reveal">I chose the design profiles to bring in; the CPO finalised the list.</p>
+        <div class="cast four">
+          <div class="reveal"><h3>One designer per tribe</h3><p>Adoption across the whole team.</p></div>
+          <div class="reveal"><h3>The design system designer</h3><p>Changes at the source.</p></div>
+          <div class="reveal"><h3>A UI designer</h3><p>Visual changes without waiting for squad priorities.</p></div>
+          <div class="reveal"><h3>The UX writer</h3><p>Wording fixes without competing for squad time.</p></div>
+        </div>
+        <p class="reveal" style="margin-top:28px">Demo day: contributions on web, iOS, Android, backend and the design system.</p>
+        <figure class="reveal" style="margin:28px 0 0"><img src="assets/vibe-coding/before-after-week.png" alt="Recent searches before and after the change" style="width:100%;max-width:560px;display:block;border-radius:8px"><figcaption>A change shipped during the dedicated week: recent searches, before (left) and after (right).</figcaption></figure>
+      </section>
+
+      <section class="chapter" id="now">
+        <span class="label">Where it stands</span>
+        <h2 class="reveal">Speed up one link, and the bottleneck moves.</h2>
+        <p class="reveal">As engineers became much faster with AI, product became the new bottleneck, and vibe coding itself was clearly less adopted. But it changed something deeper: by testing, people made the tools their own, and AI is now widely used in our processes. Product people now use it for tracking, features and proofs of concept.</p>
+        <figure class="funnel reveal" aria-label="Diagram: many ideas and designs funnel into product decisions, the new bottleneck, then flow quickly through AI-accelerated engineering to production">
+          <svg viewBox="0 0 700 350" role="img">
+            <ellipse class="blob" cx="210" cy="180" rx="190" ry="105"/>
+            <ellipse class="blob" cx="560" cy="180" rx="130" ry="45"/>
+            <polyline class="chain" points="60,110 130,90 205,110 260,145 310,160 384,174"/><polyline class="chain" points="95,160 165,135 225,165 270,195 348,176"/><polyline class="chain" points="70,210 150,185 215,215 320,192 384,186"/><polyline class="chain" points="110,250 185,230 270,195"/>
+            <path class="wall" d="M 150 62 C 270 62, 300 150, 384 163"/>
+            <path class="wall" d="M 150 298 C 270 298, 300 210, 384 197"/>
+            <path class="wall" d="M 420 166 L 660 166"/>
+            <path class="wall" d="M 420 194 L 660 194"/>
+            <rect class="item" x="49" y="99" width="22" height="22" rx="5"/><rect class="item" x="84" y="149" width="22" height="22" rx="5"/><rect class="item" x="59" y="199" width="22" height="22" rx="5"/><rect class="item" x="99" y="239" width="22" height="22" rx="5"/><rect class="item" x="119" y="79" width="22" height="22" rx="5"/><rect class="item" x="154" y="124" width="22" height="22" rx="5"/><rect class="item" x="139" y="174" width="22" height="22" rx="5"/><rect class="item" x="174" y="219" width="22" height="22" rx="5"/><rect class="item" x="194" y="99" width="22" height="22" rx="5"/><rect class="item" x="214" y="154" width="22" height="22" rx="5"/><rect class="item" x="204" y="204" width="22" height="22" rx="5"/><rect class="item" x="249" y="134" width="22" height="22" rx="5"/><rect class="item" x="259" y="184" width="22" height="22" rx="5"/><rect class="item" x="299" y="149" width="22" height="22" rx="5"/><rect class="item" x="309" y="181" width="22" height="22" rx="5"/><rect class="item" x="337" y="165" width="22" height="22" rx="5"/>
+            <rect class="item" x="449" y="169" width="22" height="22" rx="5"/><rect class="item" x="489" y="169" width="22" height="22" rx="5"/><rect class="item" x="529" y="169" width="22" height="22" rx="5"/><rect class="item" x="569" y="169" width="22" height="22" rx="5"/><rect class="item" x="609" y="169" width="22" height="22" rx="5"/>
+            <rect class="neck" x="384" y="162" width="36" height="36" rx="7"/>
+            <path class="arrow" d="M 664 180 L 690 180 M 682 173 L 690 180 L 682 187"/>
+            <text class="t" x="200" y="334">Ideas, designs, requests</text>
+            <text class="t on" x="402" y="114">Product decisions</text>
+            <text class="t" x="540" y="228">Engineering, sped up by AI</text>
+            <text class="t" x="640" y="132">Production →</text>
+          </svg>
+          <figcaption>Before AI-assisted coding, the narrow point was engineering capacity. Now it's product decisions.</figcaption>
+        </figure>
+        <p class="reveal" style="margin-top:28px"><strong>Proof of adoption:</strong> Claude Code is now part of everyday work.</p>
+        <div class="facts reveal">
+          <div><strong>Most PMs</strong><span>now use it regularly</span></div>
+          <div><strong>Most UX designers</strong><span>now use it regularly</span></div>
+        </div>
+        <p class="reveal" style="margin-top:28px"><strong>Spreading it in the design team.</strong> After a feedback session with the team, I ran workshops with the UX team in September: building your own assistant with Claude Code, and prototyping with Claude Code. Since then, 3 designers have built prototypes with it.</p>
+      </section>
+
+      <section class="chapter" id="now">
+        <span class="label">Now · Making it last</span>
+        <h2 class="reveal">From a tool to a way of working.</h2>
+        <p class="reveal">I'm now building two tools for the whole design team, on my own:</p>
+        <div class="cast">
+          <div class="reveal"><h3>An AI-era skill matrix</h3><p>Four levels of AI maturity: usage, mobilisation, automation and reorganisation.</p></div>
+          <div class="reveal"><h3>A PM–designer collaboration framework</h3><p>I run workshops with PMs and designers so they decide together how they want to work, with examples to choose from.</p></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="learnings">
+        <span class="label">What I learned</span>
+        <h2 class="reveal">Principles I apply to any transformation</h2>
+        <ul class="principles reveal">
+          <li><strong>Experiment fast rather than theorise.</strong> A quick test shows the real limits sooner than any debate.</li>
+          <li><strong>Prove it small, then scale it.</strong> A safe first scope makes people say yes.</li>
+          <li><strong>Ask the governance questions before scaling.</strong> Ownership and quality decide whether a new practice lasts.</li>
+          <li><strong>Design the whole system, not just the tool.</strong> Speeding up one link moves the bottleneck elsewhere.</li>
+          <li><strong>Adoption comes from doing.</strong> People own a new tool by trying it on their own work.</li>
+        </ul>
+        <p class="credits" style="margin-top:32px">Thanks to the first engineer who tried it with me, and then built a complete workflow to help non-technical people get started, and to the POC pairs. AI maturity levels from <i>Change Tech</i> (Autissier &amp; Moutot, 2026).</p>
+      </section>
+    </div>
+  </div>
+
+  <a class="next" href="case-gen-z.html">
+    <span class="label">Up next · 04</span>
+    <span class="serif">Turned a Gen Z strategy into an experience vision, and carried video from steerco to production</span>
+  </a>
+
+  <footer class="site">
+    <span>Melanie Meng · 2026</span>
+    <span class="links"><a href="mailto:melanie.meng14@gmail.com">melanie.meng14@gmail.com</a> · <a href="https://www.linkedin.com/in/m%C3%A9lanie-meng-3a402173" target="_blank" rel="noopener">LinkedIn ↗</a></span>
+  </footer>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>

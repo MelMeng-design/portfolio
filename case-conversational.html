@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI search — Melanie Meng</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="public">
+
+<header class="topbar">
+  <a href="index.html">Melanie Meng</a>
+  <nav>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="case-head">
+    <a class="back" href="index.html#work">← All work</a>
+    <p class="label accent" style="margin-top:28px">01 · leboncoin · AI search</p>
+    <h1 class="case-title reveal">I made the case to stop an AI feature users didn't need, and designed the one they use.</h1>
+    <div class="case-meta reveal">
+      <div><span class="label">My role</span>Research lead on the 2025 evaluation, sole designer on voice search, hands-on alongside my management role<br>Contributor to the 2023 conversational tests</div>
+      <div><span class="label">Team</span>Product Managers, engineering, user research</div>
+      <div><span class="label">Timeline</span>Research: March 2025<br>Voice search launch: March 2026</div>
+      <div><span class="label">Scope</span>Conversational search (cars) → voice search (all categories, Android)</div>
+    </div>
+  </section>
+
+  <figure class="hero-visual reveal">
+    <div class="hero-phones">
+      <img src="assets/vocal%20search/Homepage%20loggu%C3%A9.png" alt="Homepage with voice search entry point">
+      <img src="assets/vocal%20search/onboard.png" alt="Voice search opening with example queries">
+      <img src="assets/vocal%20search/loading.png" alt="Processing screen showing category and filters being selected">
+      <img src="assets/vocal%20search/Search%20Result%20Page%20%F0%9F%A4%96-public.png" alt="Results page with pre-selected filters">
+    </div>
+    <figcaption>Voice search on the leboncoin Android app. Interface in French.</figcaption>
+  </figure>
+
+  <div class="case-body">
+    <nav class="toc" aria-label="Sections">
+      <span class="toc-part">Part 1 · Stopping</span>
+      <a href="#tldr">TL;DR</a>
+      <a href="#context">Context</a>
+      <a href="#research">Research</a>
+      <a href="#insights">Insights</a>
+      <a href="#decision">Decision</a>
+      <a href="#conversational">Conversational needs</a>
+      <span class="toc-part">Part 2 · Voice search</span>
+      <a href="#need">The real need</a>
+      <a href="#stance">The stance</a>
+      <a href="#discovery">What tests revealed</a>
+      <a href="#design">Design choices</a>
+      <a href="#evaluation">Model evaluation</a>
+      <a href="#failure">Designing for failure</a>
+      <a href="#impact">Launch &amp; impact</a>
+      <a href="#next">What's next</a>
+      <a href="#learnings">What I learned</a>
+    </nav>
+
+    <div>
+      <section class="chapter" id="tldr">
+        <span class="label">TL;DR</span>
+        <div class="tldr reveal"><ul>
+          <li><b>Problem</b><span>Keeping conversational search meant a heavy code migration. Should we invest that time? The MVP, parallel to the classic search, was barely used, with no conversion gain.</span></li>
+          <li><b>What I did</b><span>Led the research and recommended not to migrate it. Then designed voice search inside the existing search, turning what people say into filters.</span></li>
+          <li><b>Result</b><span>Voice search launched across all categories. Voice users reach a lead 1.3 times as often (observational).</span></li>
+        </ul></div>
+        <div class="facts reveal">
+          <div><strong>Under 1%</strong><span>click-through of the conversational MVP</span></div>
+          <div><strong>65%</strong><span>of voice searches reach the results page (microphone access granted)</span></div>
+          <div><strong>Cars → All</strong><span>categories covered</span></div>
+        </div>
+      </section>
+
+            <div class="part reveal">
+        <span class="label">Part 1</span>
+        <h2>The most important iteration was stopping.</h2>
+      </div>
+
+      <section class="chapter" id="context">
+        <span class="label">Context</span>
+        <h2 class="reveal">The question: invest in a heavy code migration to keep conversational search?</h2>
+        <p class="reveal">A cars-only MVP: an assistant showing a few ads in a chat, next to the classic results page. The goal was search efficiency, and the feature wasn't moving it.</p>
+        <div class="facts reveal">
+          <div><strong>Under 1%</strong><span>click-through on the feature</span></div>
+          <div><strong>No gain</strong><span>in conversion vs. control group</span></div>
+          <div><strong>Cars only</strong><span>MVP scope</span></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="research">
+        <span class="label">Research</span>
+        <h2 class="reveal">Testing in production, against the market</h2>
+        <p class="reveal">Before launch, I contributed to testing the concept on a prototype (8 interviews, Q4 2023). In 2025, I led its evaluation: moderated tests in production, a large survey on AI perception, and a benchmark of four AI search experiences.</p>
+      </section>
+
+      <section class="chapter" id="insights">
+        <span class="label">Insights</span>
+        <h2 class="reveal">Two searches side by side, and trust in neither.</h2>
+        <div class="insights">
+          <article class="insight reveal">
+            <q>It just answers my questions, it doesn't help me search.</q>
+            <div class="who">Vehicles user, uses AI</div>
+            <p>A Q&amp;A tool, not a search assistant.</p>
+          </article>
+          <article class="insight reveal">
+            <q>I want to switch back to La Centrale and fill in the search criteria myself.</q>
+            <div class="who">Vehicles user</div>
+            <p>A few ads in a chat felt like a partial selection. Users went back to classic search.</p>
+          </article>
+          <article class="insight reveal">
+            <q>I expected it to refine my search. For more exploratory questions, I would have gone to ChatGPT.</q>
+            <div class="who">Real estate user, uses AI</div>
+            <p>A marketplace chat competes with general assistants, and loses.</p>
+          </article>
+        </div>
+        <figure class="duo reveal">
+          <div class="duo-row" style="grid-template-columns:2.35fr 1fr"><img src="assets/conversational/chat-parallel.webp" alt="Conversational search: a chat next to a short list of ads"><img src="assets/conversational/results-page-top.png" alt="Classic results page, with the AI entry points at the top"></div>
+          <figcaption>Conversational search ran as a parallel journey (left), next to the results page people already used, where it was reached through entry points at the top (right). In this example, asked for an electric or hybrid Peugeot 2008, the chat announced Peugeots and showed results.</figcaption>
+        </figure>
+      </section>
+
+      <section class="chapter" id="decision">
+        <span class="label">Decision</span>
+        <h2 class="reveal">Stop the parallel journey. Put AI where people already search.</h2>
+        <p class="reveal">I led the research and brought the recommendation not to migrate, data in hand. The PM presented it to the Head of Product and the CPO, who validated it.</p>
+        <ol class="steps reveal">
+          <li><div><h3>Help people express their search inside the classic experience</h3></div></li>
+          <li><div><h3>Reinforce GEO rather than compete with ChatGPT</h3><p>The SEO role has since become a GEO role.</p></div></li>
+          <li><div><h3>Prove value before investing heavily</h3></div></li>
+        </ol>
+      </section>
+
+      <section class="chapter" id="conversational">
+        <span class="label">Conversational needs</span>
+        <h2 class="reveal">What a real conversational assistant would need.</h2>
+        <p class="reveal">Stopping it didn't mean giving up on conversation. Across the 2023 and 2025 tests, users told us what it would take:</p>
+        <ol class="steps reveal">
+          <li><div><h3>Ask when something is missing</h3><p>Budget, rent or buy, location: users appreciated assistants that asked.</p></div></li>
+          <li><div><h3>Remember the context</h3><p>No assistant we tested kept criteria from one message to the next.</p></div></li>
+          <li><div><h3>Explain the results</h3><p>"Why these 3? Are they best value for money? Are they from pros?"</p></div></li>
+          <li><div><h3>Answer with results, not text</h3><p>Ads, not information users could get elsewhere.</p></div></li>
+          <li><div><h3>Lower the effort</h3><p>Clickable prompts, and an easy way back to filters.</p></div></li>
+        </ol>
+      </section>
+
+            <div class="part reveal">
+        <span class="label">Part 2</span>
+        <h2>Voice search: being understood, not just heard.</h2>
+      </div>
+
+      <section class="chapter" id="need">
+        <span class="label">The real need</span>
+        <h2 class="reveal">People don't want to phrase a search. They want to be understood.</h2>
+        <p class="reveal">Facing an empty field, it's hard to know what to say (the articulation barrier, Nielsen Norman Group), and users weren't sure they'd be understood.</p>
+      </section>
+
+      <section class="chapter" id="stance">
+        <span class="label">The stance</span>
+        <h2 class="reveal">A new way to express a search, not a new search.</h2>
+        <p class="reveal">Voice feeds the classic search: one entry point, one results page, the ads users already trust.</p>
+        <div class="decision mycall reveal">
+          <span class="label">My call</span>
+          <p class="serif">Turn what people say into visible filters, not into a text query. It became the game changer in tests.</p>
+        </div>
+        <div class="design-choice reveal">
+          <div><span class="n">Entry point</span><h3>Inside the search bar</h3><p>A first-time tip explains it: say what you want, leboncoin turns it into filters.</p></div>
+          <figure class="shot accent"><img src="assets/vocal%20search/Homepage%20loggu%C3%A9.png" alt="Homepage tip introducing voice search"></figure>
+        </div>
+      </section>
+
+      <section class="chapter" id="discovery">
+        <span class="label">What tests revealed</span>
+        <h2 class="reveal">Value appeared the moment users saw they were understood.</h2>
+        <div class="insights">
+          <article class="insight reveal">
+            <q>I think it just writes what I say, that's all. Since the keyboard already does that, I don't think I'd use it.</q>
+            <div class="who">Before: first impression</div>
+          </article>
+          <article class="insight reveal">
+            <q>So you can even give filters here. I wouldn't have thought that was possible.</q>
+            <div class="who">After: with examples</div>
+          </article>
+        </div>
+        <figure class="loop reveal" aria-label="Virtuous loop: understood, trusted, richer queries, more context, better results">
+          <svg viewBox="0 0 640 360" role="img">
+            <ellipse class="ring" cx="320" cy="180" rx="230" ry="125"/>
+            <path class="arrow" transform="translate(455 79) rotate(21.6)" d="M -6 -5 L 4 0 L -6 5"/>
+            <path class="arrow" transform="translate(539 219) rotate(120.8)" d="M -6 -5 L 4 0 L -6 5"/>
+            <path class="arrow" transform="translate(320 305) rotate(180)" d="M -6 -5 L 4 0 L -6 5"/>
+            <path class="arrow" transform="translate(101 219) rotate(-120.8)" d="M -6 -5 L 4 0 L -6 5"/>
+            <path class="arrow" transform="translate(185 79) rotate(-21.6)" d="M -6 -5 L 4 0 L -6 5"/>
+            <g class="node key"><rect x="235" y="35" width="170" height="40" rx="20"/><text x="320" y="55">Visibly understood</text></g>
+            <g class="node"><rect x="469" y="121" width="140" height="40" rx="20"/><text x="539" y="141">Trust</text></g>
+            <g class="node"><rect x="375" y="261" width="160" height="40" rx="20"/><text x="455" y="281">Richer queries</text></g>
+            <g class="node"><rect x="95" y="261" width="180" height="40" rx="20"/><text x="185" y="281">More context for AI</text></g>
+            <g class="node"><rect x="26" y="121" width="150" height="40" rx="20"/><text x="101" y="141">Better results</text></g>
+            <text class="center" x="320" y="176">The more people feel understood,</text>
+            <text class="center" x="320" y="196">the better the system understands them.</text>
+          </svg>
+        </figure>
+        <p class="reveal" style="margin-top:20px">The same users, before and after seeing that their words became filters:</p>
+        <div class="queries reveal">
+          <div><span class="label">First try</span><ul><li>"Coffee table"</li><li>"Doll stroller"</li><li>"Apartment Cap d'Agde"</li></ul></div>
+          <div class="after"><span class="label accent">Second try, with examples</span><ul><li>"A Toyota C-HR under €5,000 with less than 40,000 km"</li><li>"Apartment for sale in Meudon, €500,000"</li><li>"Holiday rental with a pool in the Var"</li></ul></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="design">
+        <span class="label">Design choices</span>
+        <h2 class="reveal">Four decisions, each answering a barrier</h2>
+        <div class="design-choice reveal">
+          <div><span class="n">01 · Blank page</span><h3>Examples at the start</h3><p>They remove the blank page and push for richer queries.</p></div>
+          <figure class="shot"><img src="assets/vocal%20search/onboard.png" alt="Opening screen with example queries"></figure>
+        </div>
+        <div class="design-choice reveal">
+          <div><span class="n">02 · Friction</span><h3>A zero-click experience</h3><p>It opens listening and launches when you stop talking. In V1, a mic button made people hesitate; in V2, every participant spoke straight away.</p><span class="choice-quote">The animation lets you know it's hearing you and not bugging.</span></div>
+          <figure class="shot"><img src="assets/vocal%20search/bottomsheet.png" alt="Live transcription with pulsing microphone"></figure>
+        </div>
+        <div class="design-choice reveal">
+          <div><span class="n">03 · Mental model</span><h3>A wait that shows understanding</h3><p>Words visibly turn into filters: understanding, not transcription. The wait feels shorter.</p></div>
+          <figure class="shot"><img src="assets/vocal%20search/loading.png" alt="Processing steps: category, filters, ads"></figure>
+        </div>
+        <div class="design-choice reveal">
+          <div><span class="n">04 · Control</span><h3>Filters front and centre on results</h3><p>A launch prerequisite: they confirm what was understood and make corrections easy.</p><span class="choice-quote">If it's the wrong category, I'd change it in the box at the top.</span></div>
+          <figure class="shot"><img src="assets/vocal%20search/Search%20Result%20Page%20%F0%9F%A4%96-public.png" alt="Results page with a pre-filtered banner and filter chips"></figure>
+        </div>
+      </section>
+
+      <section class="chapter" id="evaluation">
+        <span class="label">Model evaluation</span>
+        <h2 class="reveal">Judging the output before and after launch.</h2>
+        <ol class="steps reveal">
+          <li><div><h3>Wizard of Oz in user tests</h3><p>Users spoke their search; I turned it into filters by hand, within the model's known limits. Real queries, and early failures, like Dole vs. Dol.</p></div></li>
+          <li><div><h3>Team test sessions</h3><p>Each of us ran queries and rated the output.</p></div></li>
+          <li><div><h3>After launch: output picking</h3><p>Sampled queries scored for quality, to improve the model. Zero-result pages were more than twice as frequent with voice; picking showed why: the location was applied strictly, while people usually mean an area around it.</p></div></li>
+        </ol>
+        
+      </section>
+
+      <section class="chapter" id="failure">
+        <span class="label">Designing for failure</span>
+        <h2 class="reveal">Every misunderstanding has a way out.</h2>
+        <table class="compare reveal">
+          <thead><tr><th>What can go wrong</th><th>Design response</th></tr></thead>
+          <tbody>
+            <tr><td>Last words cut, often the budget</td><td>Bug fixed before launch</td></tr>
+            <tr><td>Location misheard (Dole vs. Dol)</td><td>Visible filter, editable in one tap</td></tr>
+            <tr><td>Location applied too strictly (more than twice as many zero-result pages)</td><td>Found through picking. Next: search an area around the location, identified, not yet prioritised</td></tr>
+            <tr><td>Wrong category</td><td>Visible filter, editable in one tap</td></tr>
+            <tr><td>Vague query (rent or buy?)</td><td>Examples that push for more criteria</td></tr>
+            <tr><td>Too many filters, few or no results</td><td>Zero-result pages monitored after launch</td></tr>
+            <tr><td>Noise or interruption</td><td>Pause button</td></tr>
+            <tr><td>The model gets it wrong</td><td>Restart button</td></tr>
+            <tr><td>Nothing understood</td><td>No guess: a dedicated screen says so, and one tap restarts listening</td></tr>
+          </tbody>
+        </table>
+        <div class="design-choice reveal">
+          <div><span class="n">When nothing is understood</span><h3>Say it, rather than guess</h3><p>If the model can't extract a usable query, it doesn't launch a random search. It tells the user, and offers to try again in one tap.</p></div>
+          <figure class="shot"><img src="assets/vocal%20search/not-understood.png" alt="Screen: We didn't understand what you said, with a Try again button"></figure>
+        </div>
+      </section>
+
+      <section class="chapter" id="impact">
+        <span class="label">Launch &amp; impact</span>
+        <h2 class="reveal">Where the MVP stayed on cars, voice search scaled.</h2>
+        <p class="reveal">Launched in March 2026 across all categories, versus cars only for the MVP, on Android first.</p>
+        <div class="results">
+          <div class="result reveal"><div class="num">65%</div><p>funnel conversion, from opening voice search to the results page (microphone access granted)</p></div>
+          <div class="result reveal"><div class="num">2.5</div><p>voice searches per user on average</p></div>
+          
+        </div>
+        <div class="facts reveal" style="grid-template-columns:1fr">
+          <div><strong>1.3×</strong><span>voice users reach a lead 1.3 times as often as keyword users. Observational: voice users self-select, so this shows promise, not proof.</span></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="next">
+        <span class="label">What's next</span>
+        <h2 class="reveal">The right threshold depends on the cost of an error.</h2>
+        <p class="reveal">Voice search can fail softly: people fix a filter in one tap. In my scope today, a designer from my team works on conversational AI for customer service, where a wrong answer costs more. The team checked that escalated cases deserved escalation: they all did. I pushed them further, to assess the quality of the answers that were not escalated, and how to tell whether the threshold is right. In progress.</p>
+      </section>
+
+      <section class="chapter" id="learnings">
+        <span class="label">What I learned</span>
+        <h2 class="reveal">Principles I now apply to any AI experience</h2>
+        <ul class="principles reveal">
+          <li><strong>Integrate, don't duplicate.</strong> AI that runs beside the core experience splits trust. AI inside it strengthens it.</li>
+          <li><strong>Make understanding visible.</strong> Perceived value comes from seeing you were understood, not from the technology.</li>
+          <li><strong>Know where you can win.</strong> Don't compete with general assistants on their ground; be present there.</li>
+          <li><strong>Keep the user in control.</strong> Show what the system understood and let people correct it.</li>
+        </ul>
+        <p class="credits" style="margin-top:32px">I led the research: user interviews, comparative tests and the first draft of the survey, with two Product Managers. A researcher helped refine the survey and run it on the panel. 2023 usability tests led by a user researcher, with a product designer.</p>
+      </section>
+    </div>
+  </div>
+
+  <a class="next" href="case-team.html">
+    <span class="label">Up next · 02</span>
+    <span class="serif">Shaped a design organisation over four years: career paths, hiring, management, and the shift to AI</span>
+  </a>
+
+  <footer class="site">
+    <span>Melanie Meng · 2026</span>
+    <span class="links"><a href="mailto:melanie.meng14@gmail.com">melanie.meng14@gmail.com</a> · <a href="https://www.linkedin.com/in/m%C3%A9lanie-meng-3a402173" target="_blank" rel="noopener">LinkedIn ↗</a></span>
+  </footer>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>

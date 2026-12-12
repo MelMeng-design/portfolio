@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search funnel — Melanie Meng</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="public">
+
+<header class="topbar">
+  <a href="index.html">Melanie Meng</a>
+  <nav>
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section class="case-head">
+    <a class="back" href="index.html#earlier">← Earlier work</a>
+    <p class="label accent" style="margin-top:28px">E1 · leboncoin · Search</p>
+    <h1 class="case-title reveal">Increased contacts from search by guiding users to the right filters.</h1>
+    <div class="case-meta reveal">
+      <div><span class="label">My role</span>Staff UX designer, search team</div>
+      <div><span class="label">Team</span>PM, engineers</div>
+      <div><span class="label">Scope</span>Real estate, vehicles, holiday rentals</div>
+      <div><span class="label">Year</span><span>Q1 2023</span></div>
+    </div>
+  </section>
+
+  <figure class="hero-visual reveal"><img src="assets/search-funnel/funnel-screens.webp" alt="Guided search funnel: home shortcuts, recent searches, filters, location with radius" style="width:100%;display:block;border-radius:8px"><figcaption>The guided funnel in real estate: shortcut, recent searches, filters, location.</figcaption></figure>
+
+  <div class="narrow">
+    <section class="chapter">
+      <span class="label">TL;DR</span>
+      <div class="tldr reveal"><ul>
+        <li><b>Problem</b><span>In qualitative research, we saw users struggle with a single search bar. Behavioural data showed that filtered searches converted far better.</span></li>
+        <li><b>What I did</b><span>Designed a guided funnel, step by step, to bring people to the right filters. Tested each step, kept what worked, reverted what didn't.</span></li>
+        <li><b>Result</b><span>More visits with a search leading to a contact: +2% (relative) in real estate, a metric that is very hard to move.</span></li>
+      </ul></div>
+    </section>
+
+    <section class="chapter">
+      <span class="label">The insight</span>
+      <h2 class="reveal">Filtered searches convert better.</h2>
+      <p class="reveal">In qualitative research, users found search messy with only a search bar. Behavioural data showed what filters change:</p>
+      <div class="facts reveal">
+        <div><strong>+150%</strong><span>conversion for car searches with a price filter vs. keywords only</span></div>
+        <div><strong>×11</strong><span>conversion for rentals with filters</span></div>
+        <div><strong>2×</strong><span>as many real estate searches use a filter as a keyword</span></div>
+      </div>
+      <figure class="reveal mock" style="margin:28px 0 0"><img src="assets/search-funnel/before.jpg" alt="Before: homepage with a single search bar, and the search screen"><figcaption>Before: a single search bar on the homepage.</figcaption></figure>
+      <p class="reveal" style="margin-top:24px"><strong>Hypothesis:</strong> guiding users to add filters will improve search efficiency, the share of visits with a search that lead to a contact or a transaction.</p>
+    </section>
+
+    <section class="chapter">
+      <span class="label">The funnel, step by step</span>
+      <h2 class="reveal">Four design choices, from the homepage to the results.</h2>
+      <div class="design-choice reveal">
+        <div><span class="n">01 · Entry</span><h3>Shortcuts on the homepage</h3><p>Category shortcuts let people bypass the search bar and start from what they're looking for.</p><p><strong>11%</strong> of homepage visits used them.</p></div>
+        <figure class="shot"><img src="assets/search-funnel/step1.png" alt="Homepage with category shortcuts under the search bar"></figure>
+      </div>
+      <div class="design-choice reveal">
+        <div><span class="n">02 · Habits</span><h3>Recent searches first</h3><p>People often repeat the same search. We put recent searches at the top of the category list.</p><p><strong>+2% / +3%</strong> conversion in real estate and vehicles.</p></div>
+        <figure class="mock"><img src="assets/search-funnel/recent.jpg" alt="Vehicles category list with recent searches at the top"></figure>
+      </div>
+      <div class="design-choice reveal">
+        <div><span class="n">03 · Filters</span><h3>The criteria that matter, with the result count</h3><p>Each category shows its own key filters. The number of results on the button shows the impact of each filter before searching.</p></div>
+        <figure class="mock"><img src="assets/search-funnel/filters.jpg" alt="Real estate filters with the result count on the search button"></figure>
+      </div>
+      <div class="design-choice reveal">
+        <div><span class="n">04 · Location</span><h3>The radius, brought into the funnel</h3><p>The radius already existed. Bringing the location screen into the funnel, with multi-location allowed, is what improved search efficiency.</p><p><strong>+2%</strong> (relative) visits to contact in real estate.</p></div>
+        <figure class="mock"><img src="assets/search-funnel/location.jpg" alt="Location step with a radius slider and suggestions"></figure>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <span class="label">What didn't work</span>
+      <h2 class="reveal">Asking for a price too early.</h2>
+      <p class="reveal">A price step right after location lowered conversion. People look at offers before setting a budget. We reverted it.</p>
+      <div class="design-choice reveal">
+        <div class="versus single" style="margin-top:0"><div class="loss"><div class="num">−6.5%</div><p>conversion with a price step after location, reverted</p></div></div>
+        <figure class="mock"><img src="assets/search-funnel/price.jpg" alt="Price step asking for a maximum budget"></figure>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <span class="label">Holiday rentals</span>
+      <h2 class="reveal">Another category, another logic.</h2>
+      <figure class="reveal mock" style="margin:28px 0 0"><img src="assets/search-funnel/holiday-location.jpg" alt="Holiday rentals funnel: location suggestions, a single area, recent searches"><figcaption>Holiday rentals: one area at a time, and recent searches with their dates.</figcaption></figure>
+      <div class="design-choice reveal">
+        <div>
+          <p>Holiday rentals needed their own steps. We adapted the funnel:</p>
+          <ul class="principles" style="margin-top:16px">
+            <li><strong>One area, for the map.</strong> +5% visits to contact.</li>
+            <li><strong>Dates first, for accurate prices.</strong> A date step, which people can skip. +2% visits to contact.</li>
+            <li><strong>Clearer labels, screens reordered</strong> after a drop: drop reduced by 5%.</li>
+          </ul>
+        </div>
+        <figure class="shot"><img src="assets/search-funnel/holiday-dates.png" alt="Date step in the holiday rentals funnel, with a skip button"></figure>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <span class="label">What I learned</span>
+      <ul class="principles reveal">
+        <li><strong>Follow how people browse, not how the data is structured.</strong> Asking for price too early hurt conversion: people look at offers before setting a budget.</li>
+        <li><strong>Each category has its own logic.</strong> One search journey doesn't fit real estate, vehicles and holiday rentals alike.</li>
+        <li><strong>Make existing features findable.</strong> The radius already existed; putting it in the path is what made it work.</li>
+      </ul>
+    </section>
+  </div>
+
+  <a class="next" href="index.html#work">
+    <span class="label">Back to</span>
+    <span class="serif">Selected work</span>
+  </a>
+
+  <footer class="site">
+    <span>Melanie Meng · 2026</span>
+    <span class="links"><a href="mailto:melanie.meng14@gmail.com">melanie.meng14@gmail.com</a> · <a href="https://www.linkedin.com/in/m%C3%A9lanie-meng-3a402173" target="_blank" rel="noopener">LinkedIn ↗</a></span>
+  </footer>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
