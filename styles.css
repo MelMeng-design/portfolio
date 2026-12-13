@@ -520,3 +520,4 @@ figcaption { font-size: 13px; color: var(--ink-3); margin-top: 10px; }
 .mycall .label { display: block; margin-bottom: 8px; color: var(--accent); }
 .mycall .serif { font-size: 21px; }
 .cast:has(> div:nth-child(2):last-child) { grid-template-columns: repeat(2, 1fr); }
+.mycall .mycall-note { font-size: 15px; color: var(--ink-2); margin-top: 8px; }
